@@ -76,10 +76,14 @@
 
     <h2>Signing in with Google (optional)</h2>
     <p>If you tap Sign in with Google, Google shows you which account the app will use and asks for permission. The app receives your Google account's email address, which it shows on the More screen so you know which account you're using. It does not send your email address to us.</p>
-    <p>The only Google data permission the app asks for is the hidden app folder in your Google Drive (<code>drive.appdata</code>). The app can't see or open any other file in your Drive.</p>
+    <p>The app asks for two Google Drive permissions. Backups use the hidden app folder in your Drive (<code>drive.appdata</code>). Team sessions use <code>drive.file</code>, which only covers files and folders the app made itself. The app can't see or open any other file in your Drive.</p>
 
     <h2>Backup to your Google Drive</h2>
     <p>When you tap Back up now, the app copies your projects into that hidden app folder in your own Google Drive. When you tap Restore, it reads them back. The backup sits in your Drive account. We never receive a copy and can't read it. Google's privacy policy covers how Google stores files in Drive.</p>
+
+    <h2>Working with a second phone (team sessions)</h2>
+    <p>When you start or join a team session, the app puts an encrypted copy of that project in a folder in your Google Drive that anyone with the link can open. Only someone who scans your session code can decrypt it. Ending the session removes the link. The other phone keeps the copy it already has.</p>
+    <p>To connect the two phones with one scan, the phone that scans the code leaves a short encrypted note on our server for the phone that showed it. The note only says where the scanning phone's folder is. We can't read it, and it isn't tied to an account. It's deleted when the code is closed, or within 8 days at the latest. Our server uses each phone's IP address only to limit abuse and doesn't save it.</p>
 
     <h2>Purchases</h2>
     <p>Credits are bought through Google Play. Google handles the payment, and we never see your card or payment details. We use RevenueCat to confirm purchases with Google Play. RevenueCat receives an anonymous ID created by the app, the details of what you bought and when, and basic device information such as the Android and app version. It does not receive your email address or your projects.</p>
