@@ -57,7 +57,7 @@
   <main>
     <h1>Privacy Policy — Store &amp; Forget</h1>
     <div class="meta">
-      <div><b>Effective date:</b> 2026-12-24</div>
+      <div><b>Effective date:</b> 2026-12-27</div>
       <div><b>App:</b> Store &amp; Forget (Android, iPhone, iPad and web browsers)</div>
       <div><b>Operator:</b> Hyper Koala Studio</div>
       <div><b>Contact:</b> <a href="mailto:privacy@hyperkoalastudio.com">privacy@hyperkoalastudio.com</a></div>
@@ -67,13 +67,14 @@
     <p>Store &amp; Forget is an inventory tracker for Android, iPhone and iPad that helps you remember where you put physical items in your home. You take a photo of something, optionally tag and describe it, and the app records which area and spot it went into. Your inventory lives on your device by default. Everything that sends data anywhere — AI features, sign-in, ads, cloud backup, buying scan credits, and sharing an inventory with other people — is optional, and each one is described below.</p>
 
     <h2>Data we collect</h2>
-    <p>The app collects only what you actively put into it:</p>
+    <p>Most of what the app collects is what you put into it yourself:</p>
     <ul>
       <li><b>Photos</b> you take with the camera or pick from your photo library and attach to items.</li>
       <li><b>Text you type</b> — item names, descriptions, specifications, tags, notes, and the names you give to areas and spots.</li>
       <li><b>Documents you attach to an item</b> — receipts, warranty cards, manuals, and other files (JPEG, PNG, WebP, HEIC, or PDF), together with the label you choose for each one.</li>
       <li><b>Optional item details</b> — a price and currency, and an expiry or "use by" date.</li>
     </ul>
+    <p>Ads, signing in, and the online services the app connects to collect a little more, such as your IP address. The sections below say what each one collects.</p>
     <p>If you choose to sign in (see "Signing in" below), we also receive your <b>Google account email, name, and profile photo</b> from Google Sign-In (or, with Sign in with Apple, your name if you share it and your email or a Hide My Email relay address), and the app is assigned a <b>user ID</b> that identifies your account to our scan-credit service. If you unlock something for free, our server keeps your email address with that record (see "What our server keeps" under "Using your own Gemini API key").</p>
     <p>We do <b>not</b> collect:</p>
     <ul>
@@ -241,6 +242,7 @@
       <li><b>Over-the-air JavaScript updates (Expo / EAS Update).</b> Smaller fixes ship as a JavaScript bundle downloaded from Expo's update service, which is the standard update mechanism for React Native apps. This can change the app's JavaScript only — it cannot add native code, cannot add or change a permission, and cannot change what the app is allowed to do on your device. When one has downloaded, the app tells you, and it applies the next time you restart the app.</li>
     </ul>
     <p><b>What an update check sends.</b> On launch, the app asks Expo's update service whether a newer bundle exists. That request carries the platform ("android" or "ios"), the app's runtime version and release channel, the ID of the bundle it is currently running, and an <b>EAS client ID</b> — a random identifier generated the first time the app runs and kept in the app's own private storage. It is not your device's advertising ID, not a hardware identifier, and is not linked to your Google account, your name, or your inventory; clearing the app's data or uninstalling the app discards it. <b>No inventory data of any kind is sent in an update check.</b> Expo processes this as our service provider, under <a href="https://expo.dev/privacy">Expo's privacy policy</a>.</p>
+    <p><b>Checking for a new version.</b> On Android, the app also asks our own server for the latest version number when it opens, even if you're signed out. That request carries no account or inventory data. Like any web request, it arrives with your IP address (see "Scan-credit service" above).</p>
 
     <h2>Notifications</h2>
     <p>If you turn on reminders (for items you have lent out, or for items about to expire), the app schedules those notifications <b>on your device</b>. Nothing about them is sent to us or to anyone else, and no reminder is delivered through a server.</p>
